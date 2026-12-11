@@ -96,6 +96,7 @@ export default function ClientTemplateActionsMenu({ template, onEdit, canCreate 
         name: `${template.name} (copy)`,
         template_type: template.template_type,
         content: template.content,
+        use_jinja: template.use_jinja,
         is_default: false,
       })
       toast.success(t('success', { defaultValue: 'Success' }), {
